@@ -1,5 +1,7 @@
 # Đề xuất chương trình đào tạo nội bộ EPLAN Electric P8 2022
 
+> Bản v1, đã được thay bằng [đề xuất v2 (Basic Training)](claude-de-xuat-v2-eplan-basic.md).
+
 Phiên bản ngày 25/12/2026
 
 ## Khuyến nghị
